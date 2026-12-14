@@ -1,6 +1,6 @@
 # dsh-gpt-web-search
 
-This release requires DSH 0.2.1-alpha.1 or a compatible 0.2 release. See [compatibility details](docs/dsh-0.2-compatibility.md).
+This release supports DSH 0.3.0-rc.2 and retains its DSH 0.2 peer range. See [compatibility details](docs/dsh-0.2-compatibility.md).
 
 让稳定的 web_search 工具改由 GPT 订阅模型执行联网检索。
 
@@ -23,6 +23,7 @@ pnpm dsh plugin --profile web add github:vb2250158/dsh-gpt-web-search#<commit>
 ## 验证
 
 ```powershell
+pnpm install --frozen-lockfile --config.auto-install-peers=false
 npm test
 npm pack --dry-run
 ```

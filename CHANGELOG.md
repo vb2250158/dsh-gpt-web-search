@@ -1,5 +1,10 @@
 # 0.1.1
 
+## 0.1.6 (2026-12-15)
+
+- 支持 DSH 0.3.0-rc.2。联网检索读取 Cordis 提供的实时配置，订阅存储路径沿用宿主的路径解析。
+- Support DSH 0.3.0-rc.2. Search now reads the current Cordis configuration and uses the host to resolve the subscription-store path.
+
 ## 0.1.5 (2026-10-07)
 
 - 缩小图标绘制内容约三分之一，增加方框内的留白。

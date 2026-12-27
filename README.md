@@ -1,6 +1,6 @@
 # dsh-gpt-web-search
 
-This release supports DSH 0.4.0-alpha.2 and retains its DSH 0.2 peer range. See [compatibility details](docs/dsh-0.2-compatibility.md).
+Version 0.1.9 supports DSH 0.4.0-alpha.2 and retains its DSH 0.2 peer range. See [compatibility details](docs/dsh-0.2-compatibility.md).
 
 让稳定的 web_search 工具改由 GPT 订阅模型执行联网检索。
 
@@ -37,3 +37,5 @@ MIT
 The plugin list shows **GPT web search** in English and **GPT 联网搜索** in Chinese, following the DSH interface language. `locale/en.json` and `locale/zh.json` provide the title and description; `icon.svg` supplies self-contained artwork. The package exports and publishes these resources. The icon is adapted from Lucide; see [ICON_LICENSE.txt](ICON_LICENSE.txt).
 
 The icon uses a centered 36 × 36 viewBox to leave more space around the artwork inside the plugin icon frame.
+
+> 0.1.10 的兼容目标为 DSH 0.4.0-rc.1（上游 a27af8b2726eccfcbdbffc1c79b5100248bb81bc）；测试与部署结果待单独确认。
